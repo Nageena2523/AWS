@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: aws
+aws:
+  s3:
+
+    region: ap-south-2
+    bucket-name: amazon-s3-nageena
